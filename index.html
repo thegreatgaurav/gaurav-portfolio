@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Dhikale - Data Analyst Portfolio</title>
+    <meta name="description" content="Gaurav Dhikale - Data Analyst specializing in advanced analytics, statistical modeling, and data visualization to drive informed business decisions.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="nav-logo" onclick="scrollToSection('home')">Gaurav.</button>
+            <div class="nav-menu" id="nav-menu">
+                <button class="nav-link" onclick="scrollToSection('home')">Home</button>
+                <button class="nav-link" onclick="scrollToSection('about')">About</button>
+                <button class="nav-link" onclick="scrollToSection('experience')">Experience</button>
+                <button class="nav-link" onclick="scrollToSection('projects')">Projects</button>
+                <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">
+                <span class="name-first">Gaurav</span><br>
+                <span class="name-last">Dhikale</span>
+            </h1>
+            <h2 class="hero-title">Data Analyst</h2>
+            <p class="hero-description">
+                Transforming raw data into actionable insights through advanced analytics, statistical modeling, and data visualization to drive informed business decisions.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">Get In Touch</button>
+                <button class="btn btn-outline" onclick="scrollToSection('projects')">View My Work</button>
+            </div>
+        </div>
+        <button class="scroll-down" onclick="scrollToSection('about')">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6,9 12,15 18,9"></polyline>
+            </svg>
+        </button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Passionate about creating dynamic analytics strategies and data-driven insights</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>An accomplished and astute marketing professional with hands-on experience in digital marketing, content creation, and strategic campaign development. Expert in leveraging data analytics tools for high-impact insights and decision-making.</p>
+                    <p>Currently pursuing B.Tech in Computer Science & Engineering at Sandip University (2023-2027), combining technical expertise with analytical prowess to deliver innovative data solutions.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">7+</div>
+                            <div class="stat-label">Clients Acquired</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Internships Completed</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-header">analyst.py</div>
+                    <div class="code-content">
+<span class="code-keyword">class</span> <span class="code-class">DataAnalyst</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):
+        self.name = <span class="code-string">"Gaurav Dhikale"</span>
+        self.role = <span class="code-string">"Data Analyst"</span>
+        self.skills = [
+            <span class="code-string">"Python"</span>,
+            <span class="code-string">"SQL"</span>,
+            <span class="code-string">"Data Visualization"</span>,
+            <span class="code-string">"Statistical Analysis"</span>
+        ]
+        self.education = <span class="code-string">"B.Tech CSE (2023-2027)"</span>
+        self.location = <span class="code-string">"Nashik, Maharashtra"</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Tools and technologies I use to analyze data and drive insights</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>Analytics</h3>
+                    <p>Google Analytics, Data Analysis</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Pandas, NumPy, Matplotlib</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>SQL</h3>
+                    <p>Database Queries & Management</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📈</div>
+                    <h3>Visualization</h3>
+                    <p>Tableau, Power BI, Plotly</p>
+                </div>
+            </div>
+            <div class="skills-bars">
+                <div class="skills-column">
+                    <h4>Technical Skills</h4>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Data Visualization</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="88"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-column">
+                    <h4>Analytics Tools</h4>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Google Analytics</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Tableau</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Statistical Analysis</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Work Experience</h2>
+                <p class="section-subtitle">My professional journey and achievements</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot ongoing"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Marketing Intern (Finance Sector)</h3>
+                            <span class="company">Big Bulls (Remote)</span>
+                            <span class="period ongoing">July 2025 - Present</span>
+                        </div>
+                        <ul>
+                            <li>Acquiring clients and presenting financial market insights</li>
+                            <li>Learned risk-reward analysis in stocks, commodities, and currency markets</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot completed"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Research & Content Writing Intern</h3>
+                            <span class="company">Cannibals Media LLP</span>
+                            <span class="period">June 2025</span>
+                        </div>
+                        <ul>
+                            <li>Conducted analytical research and published content on Google Reviews</li>
+                            <li>Demonstrated responsibility and strong communication throughout the internship</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot completed"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Copywriting Intern</h3>
+                            <span class="company">InAmigos Foundation via Internshala</span>
+                            <span class="period">May 2025 - June 2025</span>
+                        </div>
+                        <ul>
+                            <li>Created compelling marketing content for various platforms</li>
+                            <li>Practiced persuasive writing techniques to boost engagement</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot completed"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Digital Marketing Intern</h3>
+                            <span class="company">One Stop (Remote)</span>
+                            <span class="period">Mar 2025 - May 2025</span>
+                        </div>
+                        <ul>
+                            <li>Managed social media platforms and created content strategies</li>
+                            <li>Coordinated with cross-functional teams to execute design and content tasks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects & Analysis</h2>
+                <p class="section-subtitle">Showcasing my data analysis expertise and successful projects</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Lead Generation Analysis</h3>
+                        <div class="project-tags">
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Campaign</span>
+                        </div>
+                    </div>
+                    <p>Analyzed telecalling campaign data that resulted in acquiring 7 new clients within 6 days, achieving 250% ROI through data-driven optimization.</p>
+                    <div class="project-metric">ROI: 250%</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Content Performance Analytics</h3>
+                        <div class="project-tags">
+                            <span class="tag">Content</span>
+                            <span class="tag">Social Media</span>
+                        </div>
+                    </div>
+                    <p>Developed comprehensive content analysis dashboard to track engagement metrics and optimize social media strategies across multiple platforms.</p>
+                    <div class="project-metric">Engagement: +45%</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>SEO Performance Dashboard</h3>
+                        <div class="project-tags">
+                            <span class="tag">SEO</span>
+                            <span class="tag">Research</span>
+                        </div>
+                    </div>
+                    <p>Built analytical framework to track and improve search engine optimization metrics, resulting in significant traffic improvements.</p>
+                    <div class="project-metric">Traffic: +60%</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Financial Market Analysis</h3>
+                        <div class="project-tags">
+                            <span class="tag">Finance</span>
+                            <span class="tag">Analytics</span>
+                        </div>
+                    </div>
+                    <p>Analyzed financial market data and developed risk-reward models for investment decision-making and client presentations.</p>
+                    <div class="project-metric">Conversion: +35%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss your next data analysis project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <p>Email</p>
+                            <a href="mailto:gauravdhikale23@gmail.com">gauravdhikale23@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <p>Phone</p>
+                            <a href="tel:+919763701142">+91 9763701142</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <p>LinkedIn</p>
+                            <a href="https://www.linkedin.com/in/gaurav-dhikale" target="_blank">View Profile</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <p>Location</p>
+                            <span>Nashik, Maharashtra</span>
+                        </div>
+                    </div>
+                    <a href="mailto:gauravdhikale23@gmail.com" class="btn btn-primary">Send Message</a>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Gaurav Dhikale. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/gaurav-dhikale" target="_blank">LinkedIn</a>
+                    <a href="mailto:gauravdhikale23@gmail.com">Email</a>
+                    <a href="tel:+919763701142">Phone</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
